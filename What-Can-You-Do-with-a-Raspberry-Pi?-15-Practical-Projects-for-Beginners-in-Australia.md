@@ -1,3 +1,6 @@
+
+<img width="580" height="597" alt="Screenshot 2026-02-11 165718" src="https://github.com/user-attachments/assets/0206ed8b-fcbf-4ebb-b2db-018b90771a6f" />
+
 The Raspberry Pi has quietly become one of the most powerful learning tools in modern technology. In Australia, it is used by students, hobbyists, educators, and even small businesses who want an affordable way to explore computing, programming, and electronics. 
 
 If you are new to [Raspberry Pi](https://www.pakronics.com.au/collections/raspberry-pi), the first question you will likely ask is simple: what can you actually do with it? The answer is—quite a lot. This guide walks you through 15 practical Raspberry Pi projects that beginners in Australia commonly build, not just for fun, but for real learning and real use. 
